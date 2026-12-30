@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Kobuki robot navigation project using STM32 microcontroller and C code for embedded systems programming.">
+    <meta name="theme-color" content="#0b1120">
+    <title>Kobuki Robot Navigation | Vatsal J Thakkar</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+    <nav class="topnav" aria-label="Main navigation"><a class="nav-brand" href="index.html">Vatsal J Thakkar</a>
+        <div class="nav-links"><a href="index.html">Home</a><a href="projects.html" class="active"
+                aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="documents/resume/Current Resume Vatsal.pdf" target="_blank"
+                rel="noopener noreferrer" class="resume-link">Resume ↗</a></div>
+    </nav>
+    <header id="header" class="wrapper">
+        <div id="logo">
+            <p class="eyebrow">Microcontroller Programming · 2026</p>
+            <h1>Kobuki ROBOT NAVIGATION</h1>
+            <p class="hero-subtitle">A group project developing C code to control a Kobuki robot through an obstacle course using STM32 microcontrollers.</p>
+            <div class="button-row hero-actions"><a class="button button-primary" href="#project-details">Explore the
+                    work ↓</a><a class="button button-secondary" href="projects.html">← All projects</a></div>
+        </div>
+    </header>
+    <main id="project-details" class="wrapper split-projects">
+        <article class="project-detail">
+            <section>
+                <h2>Project Overview</h2>
+                <p>This was our team's STM32 microcontroller project where we built C code to navigate a Kobuki robot through an obstacle course. We programmed the robot to sense its environment, make decisions about movement, and react to obstacles in real time. The challenge was balancing sensor accuracy with smooth navigation while working within strict timing constraints.</p>
+            </section>
+            <section>
+                <h2>Technical Implementation</h2>
+                <p>We configured the STM32 microcontroller to handle real-time sensor input from ultrasonic and infrared sensors. The C code processed these inputs continuously, calculating the robot's position relative to obstacles and determining the best navigation path. I wrote functions to manage motor speed control using PWM signals, which gave us precise adjustment over the robot's movement.</p>
+            </section>
+            <section>
+                <h2>Navigation and Control</h2>
+                <p>We built several navigation strategies into the C code to handle different situations. When approaching obstacles, the robot would slow down gradually rather than stopping abruptly. I created sensor fusion logic that combined data from multiple sensors to get a more accurate picture of what was around us. This helped prevent the robot from getting stuck in corners or making sudden jerky movements that could damage equipment.</p>
+            </section>
+            <section>
+                <h2>Key Learnings</h2>
+                <p>Working with the STM32 microcontroller taught me a lot about embedded systems development. I learned how sensor data needs to be processed in real time, and why timing matters when controlling motors directly. The project helped me understand the difference between reading from sensors versus writing to outputs, and how to structure code that works efficiently on a microcontroller with limited memory and processing power.</p>
+            </section>
+
+            <!-- Video Section -->
+            <section class="video-section">
+                <div class="video-caption">Kobuki Robot Navigation - YouTube Demo</div>
+                <div class="youtube-player">
+                    <iframe 
+                        src="https://www.youtube.com/embed/x3FNuYGLwJI?autoplay=1&mute=1&controls=1" 
+                        title="Kobuki Robot Navigation Video" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <section>
+                <h2>Challenges we faced</h2>
+                <p>One of the biggest challenges was dealing with sensor noise. Sometimes the ultrasonic sensors would give readings that seemed too far or too close. I worked on filtering these readings by taking multiple samples and averaging them before making movement decisions. Another issue was the robot jerking when it turned - this was because we weren't adjusting motor speeds smoothly during turns. We solved this by implementing gradual speed transitions and smoothing algorithms to reduce sudden changes in velocity.</p>
+            </section>
+
+            <!-- GitHub Repository -->
+            <section>
+                <h2>GitHub Repository</h2>
+                <p>View the complete STM32 C code and documentation:</p>
+                <p><a href="https://github.com/Praj-Uppal/MC-Project" target="_blank" rel="noopener noreferrer" class="button button-primary">View on GitHub ↗</a></p>
+            </section>
+
+            <section>
+                <h2>Project documents</h2>
+                <p>Here are the supporting documents from this embedded systems project:</p>
+                <div class="project-documents">
+                    <iframe src="documents/kobuki/Group60Wed9AM.pdf" width="100%" height="600px" frameborder="0"></iframe>
+                </div>
+                <p><a href="documents/kobuki/Group60Wed9AM.pdf" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></p>
+            </section>
+            <div class="button-row"><a class="button button-secondary" href="projects.html">← Back to projects</a><a
+                    class="button button-primary" href="mailto:vatsalthakkar789@gmail.com">Discuss a project</a></div>
+        </article>
+    </main>
+    <section class="wrapper contact-clean">
+        <div class="contact-inner">
+            <h2>Let's connect</h2>
+            <p>Interested in engineering, design or collaboration? Feel free to get in touch.</p>
+            <div class="contact-details">
+                <p><strong>Email:</strong> <a href="mailto:vatsalthakkar789@gmail.com">vatsalthakkar789@gmail.com</a>
+                </p>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/vatsal-thakkar-870377226" target="_blank" rel="noopener noreferrer">View my profile ↗</a></p>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">© <span class="current-year"></span> Vatsal J Thakkar · Built with curiosity and
+        care.</footer>
+
+    <script src="assets/js/gallery.js"></script>
+    <script>document.querySelectorAll(".current-year").forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
+</body>
+
+</html>
