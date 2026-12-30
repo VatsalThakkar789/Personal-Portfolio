@@ -4,7 +4,7 @@ Dual-degree student at Adelaide University pursuing:
 
 Bachelor of Engineering (Honours) - Mechanical (Mechatronics Major)
 Bachelor of Commerce - Banking & Finance (Major)
-Expected completion: 2028 | GPA: 6.7/7
+Expected completion: 2028 | GPA: 6.3/7
 
 🎯 Highlights
 Academic Excellence
